@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>web-app</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+    <div class="cls-container" >
+        <div class="cls-headersticky">
+            <div class="cls-header">
+                <div class="cls-logo">
+                    <i class="fa-solid fa-clone fa-rotate-90 fa-sm"></i> Topic
+                </div>
+                <div class="cls-hamburger" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="cls-headerlist">
+                    <div class="cls-alist">
+                    <a href="#home" title="Go to Home" class="active">HOME</a>
+                    <a href="#browse-topics" title="Explore Various Topics">BROWSE TOPICS</a>
+                    <a href="#how-it-works" title="Learn How It Works">HOW IT WORKS</a>
+                    <a href="#faqs" title="Frequently Asked Questions">FAQS</a>
+                    <a href="#contact" title="Get in Touch">CONTACT</a>
+                    <div class="cls-dropdown">
+                        <a href="#">PAGES <i class="fa-solid fa-angle-down fa-lg"></i></a>
+                        <div class="cls-dropdown-content">
+                            <a href="javascript:;" title="Blog">Blog</a>
+                            <a href="javascript:;" title="Products">Products</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="cls-logolist">
+                    <div class="cls-userlogo"> 
+                        <a href="javascript:;" title="User info"><i class="fa-regular fa-user"></i></a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+        
+        <div class="cls-home" id="home"></div>
+        <div class="cls-headerContainer">
+            <div class="cls-startContent">
+                <h1 class="cls-DiscoverLearnEnjoy">Discover. Learn. Enjoy</h1>
+                <h3 class="cls-bluecolor">platform for creatives around the world</h3>
+                <div class="cls-mainsearch">
+                    <div class="cls-searchcontainer">
+                        <div class="cls-iconinput">
+                            <i class="fa-solid fa-magnifying-glass cls-mainsearchicon"></i>
+                            <input type="text" placeholder="Design, Code, Marketing, Finance ...">
+                        </div>
+                        <div class="cls-mainsearchbtn">
+                            <button class="cls-searchbtn">Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cls-curveContainer">
+            <div class="cls-cardContainer">
+                <div class="cls-cardprimary">
+                    <div class="cls-cardheader">
+                        <h3>Web Design</h3>
+                        <div class="cls-box">14</div>
+                    </div>
+                    <p class="cls-paraprimary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
+                        reiciendis
+                        illo porro fugit laboriosam modi.</p>
+                    <img src="./images/topics/undraw_Remote_design_team_re_urdx.png" alt="Remote_design" srcset="">
+                </div>
+                <div class="cls-cardsecondary">
+                    <div class="cls-image">
+                        <div class="cls-cardheader">
+                            <h3>Finance</h3>
+                            <div class="cls-box">25</div>
+                        </div>
+                        <p class="cls-paraSecondary">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima
+                            itaque
+                            molestias incidunt vel nulla maiores laborum dolore odio velit magni quia ipsum.</p>
+                        <div class="cls-mainsearchbtn">
+                            <button class="cls-Learnmorebtn">Learn More</button>
+                        </div>
+                        <div class="cls-social">
+                            <div class="cls-mainsearchbtn">
+                                <p>Share: </p>
+                                <div class="cls-userlogo1"><a href="www.twitter.com" title="Follow us on twitter"><i
+                                            class="fab fa-twitter"></i></a></div>
+                                <div class="cls-userlogo1"><a href="www.facebook.com" title="Follow us on facebook"><i
+                                            class="fa-brands fa-facebook"></i></a></div>
+                                <div class="cls-userlogo1"><a href="www.printest.com" title="Follow us on printest"><i
+                                            class="fab fa-pinterest"></i></a></div>
+                            </div>
+                            <div class="cls-bookmarkicon" id="browse"><i class="fa-regular fa-bookmark"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cls-browseContainer" id="browse-topics">
+            <h1 class="cls-h1">Browse Topics</h1>
+            <div id="browse-topics" class="cls-topics-section">
+                <div class="cls-topic active" id="design">Design</div>
+                <div class="cls-topic" id="marketing">Marketing</div>
+                <div class="cls-topic" id="finance">Finance</div>
+                <div class="cls-topic" id="music">Music</div>
+                <div class="cls-topic" id="education">Education</div>
+            </div>
+
+            <div id="cards-display" class="cls-cards-section">
+            </div>
+        </div>
+        
+        <div class="cls-design" id="how-it-works">
+            <div class="cls-designcontainer">
+                <div class="cls-infoheader">How does it work?</div>
+                <div class="cls-info-box">
+                    <div class="cls-icon-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="cls-info-text">
+                        <h3>Search your favourite topic</h3>
+                        <p class="cls-infotextcolor">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Reiciendis,
+                            cumque magnam? Sequi, cupiditate quidusdam alias illum sed esse ad dignissimos libero sunt,
+                            quisquam numquam aliquam? Voluptas, accusamus omnis?</p>
+                    </div>
+                </div>
+                <div class="cls-info-box">
+                    <div class="cls-icon-box">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </div>
+                    <div class="cls-info-text">
+                        <h3>Bookmark & Keep it for yourself</h3>
+                        <p class="cls-infotextcolor">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint
+                            animi
+                            necessitatibus aperiam repudiandae nam omnis est vel quo, nihil repellat quia velit error
+                            modi
+                            earum similique edit labore. Doloreque, repudiandae?</p>
+                    </div>
+                </div>
+                <div class="cls-info-box">
+                    <div class="cls-icon-box special">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div class="cls-info-text">
+                        <h3>Read & Enjoy</h3>
+                        <p class="cls-infotextcolor">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi
+                            vero
+                            quiquam, rem assumenda similique voluptas distinctio, iste est hic eveniet debitis ut
+                            ducimus
+                            beatae id? Quam culpa deleniti officiis autem?</p>
+                    </div>
+                </div>
+                <div class="cls-cta-button">
+                    <p>Want to learn more?</p>
+                    <a href="www.youtube.com" title="Follow us on youtube">Check out Youtube</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cls-faqheader" id="faqs">
+            <h1 class="cls-h1">Frequently Asked <br>Questions</h1>
+        </div>
+
+
+        <div class="cls-faqdesign">
+            <div class="cta-faq-image">
+                <img src="./images/faq_graphic.jpg" alt="FAQ Image">
+            </div>
+            <div class="cls-faq-content">
+                <div class="cls-accdesign">
+                    <div class="cls-accitem">
+                        <div class="cls-accheader acc-active">
+                            <span>What is this component?</span>
+                            <span class="cls-accicon"></span>
+                        </div>
+                        <div class="cls-acccontent">
+                            <p>Lorem ipsum, dolor sit <strong>amet consectetur adipisicing elit.</strong> Eaque
+                                consequuntur odit ipsum ipsa
+                                beatae quam totam amet non! Iste dolore.</p>
+                        </div>
+                    </div>
+                    <div class="cls-accitem">
+                        <div class="cls-accheader">
+                            <span>How does it work?</span>
+                            <span class="cls-accicon"></span>
+                        </div>
+                        <div class="cls-acccontent">
+                            <p>Lorem ipsum dolor sit, <strong>amet consectetur adipisicing elit.</strong> Dolorem qui
+                                natus quasi facere
+                                nesciunt.</p>
+                        </div>
+                    </div>
+                    <div class="cls-accitem">
+                        <div class="cls-accheader">
+                            <span>Is it customizable?</span>
+                            <span class="cls-accicon"></span>
+                        </div>
+                        <div class="cls-acccontent">
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. <strong>Quaerat accusamus
+                                    commodi enim
+                                    tempora possimus tenetur</strong> dolorem quidem obcaecati veritatis dolores sed
+                                quasi laboriosam,
+                                consectetur perspiciatis natus corrupti iste vitae doloremque?.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cls-getInTouchContainer" id="contact">
+            <div class="cls-alignCenter">
+                <h1 class="cls-h1">Get in touch</h1>
+            </div>
+            <div class="cls-get-in-touch">
+
+                <div class="cls-location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.7379546448593!2d-122.39340468452988!3d37.79587477972235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858087ef7c6c0d%3A0x7eee4a1f366b3a70!2sFrancisco%20Park!5e0!3m2!1sen!2sus!4v1661995727550!5m2!1sen!2sus"
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="cls-contact-info">
+                    <div class="cls-office-details">
+                        <h3>Head office</h3>
+                        <p class="cls-primarypara">Bay St &, Larkin St, San Francisco, CA 94109, United States</p>
+                        <hr>
+                        <p class="cls-secondarypara">Phone: <a href="tel:1224341" class="cls-span cls-foot-number"
+                                title="call us">305-246-9671</a> </p>
+                        <p class="cls-secondarypara">Email: <a href="mailto:info@company.com"
+                                class="cls-span cls-foot-email" title="mail to us">info@company.com</a></p>
+                    </div>
+                </div>
+                <div class="cls-contact-info">
+                    <div class="cls-office-details">
+                        <h3>Dubai office</h3>
+                        <p class="cls-primarypara">Burj Park, Downtown Dubai, United Arab Emirates</p>
+                        <hr>
+                        <p class="cls-secondarypara">Phone: <a href="tel:1224341" title="call to us"
+                                class="cls-span cls-foot-number">110-220-3400</a></p>
+                        <p class="cls-secondarypara">Email: <a href="mailto:info@company.com" title="mail to us"
+                                class="cls-span cls-foot-email">info@company.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="cls-foot-container">
+                <div class="cls-foot-left">
+                    <div class="cls-foot-topic">
+
+                        <span><i class="fa-solid fa-clone fa-rotate-90 fa-sm"></i> Topic</span>
+                    </div>
+                </div>
+                <div class="cls-foot-resources">
+                    <h3>Resources</h3>
+                    <a href="javascript:;" title="move to home">Home</a>
+                    <a href="javascript:;" title="move to how its work">How it works</a>
+                    <a href="javascript:;" title="move to faqs">FAQs</a>
+                    <a href="javascript:;" title="move to contact">Contact</a>
+                </div>
+                <div class="cls-foot-info">
+                    <h3>Information</h3>
+                    <a href="tel:305-240-9671" title="call to us" class="cls-foot-number">305-240-9671</a>
+                    <a href="mailto:info@company.com" title="mail to us" class="cls-foot-email">info@company.com</a>
+                </div>
+                <div class="cls-foot-right">
+                    <div class="cls-dropdown">
+                        <button class="cls-foot-lang-btn">English <i class="fa-solid fa-caret-down"></i></button>
+                        <div></div>
+                        <div class="cls-dropdown-content">
+                            <a href="javascript:;" title="select tamil">Tamil</a>
+                            <a href="javascript:;" title="select germen">Germen</a>
+                        </div>
+                    </div>
+                    <div class="cls-foot-design">
+                        <div>Copyright © <span id="currentYear"></span> Topic Listing Center.</div>
+                        <div>All rights reserved.</div>
+                        <div class="cls-mt15">Design: <span class="cls-span2">TemplateMo</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+            </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+<script>
+function toggleMenu() {
+    const headerList = document.querySelector('.cls-headerlist');
+    headerList.classList.toggle('show');
+}
+// function toggleTopicsMenu() {
+//     const topicsSection = document.querySelector('.cls-topics-section');
+//     topicsSection.classList.toggle('show');
+// }
+
+
+</script>
+
+</html>

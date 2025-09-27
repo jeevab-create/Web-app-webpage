@@ -1,0 +1,21 @@
+.cls-votesuccess
+{
+    width: 60%;
+    margin:0px auto;
+    border: 1px solid red;  
+}
+h1 {
+    position: absolute; 
+    text-align: center;
+    color: rgb(58, 109, 0); 
+    inset: 30% 0 0 0 ;
+  }
+  
+  .cls-votesuccess canvas {
+    overflow-y: hidden;
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    position: fixed;
+    inset: 0 0 0 0;
+  }
